@@ -2,7 +2,7 @@
 
 Engineering excellence through continuous learning, responsibility, and attention to detail.
 
-[Website](https://techkraftinc.com) · [Contact](mailto:kapil@techkraftinc.com)
+[Website](https://techkraftinc.com) · [Contact](mailto:kapil@techkraftinc.com) · [Careers](https://techkraftinc.com/careers/)
 
 ---
 
@@ -10,25 +10,24 @@ Engineering excellence through continuous learning, responsibility, and attentio
 
 | Project | Description |
 |---------|-------------|
-| [Shikar Insurance](https://github.com/techkraft/shikar_insurance) | Node.js/Express app with session auth, SQLite, PDF document management |
+| [Shikar Insurance](https://github.com/techkraft/shikar_insurance) | Node.js/Express + SQLite with session auth and PDF document management |
 | [Recruiter-Analyser](https://github.com/techkraft/recruiter-analyser) | Python/FastAPI + AWS Bedrock for AI-powered candidate evaluation |
 | [Take-Home Assignments](https://github.com/techkraft/take-home-assignments) | OpenCode-based recruitment system with structured scoring |
 
-## Our Standards
+## Our Engineering Standards
 
-We maintain documented engineering practices for consistency and quality:
-
-- [Repository Naming](https://github.com/techkraft/best-practices/blob/main/git/01-repo-naming.md) — Naming conventions for clarity
+- [Repository Naming](https://github.com/techkraft/best-practices/blob/main/git/01-repo-naming.md) — Clear, consistent naming conventions
 - [Branching Strategy](https://github.com/techkraft/best-practices/blob/main/git/02-branching-strategy.md) — Workflow and branch types
 - [Code Review](https://github.com/techkraft/best-practices/blob/main/git/05-code-review.md) — Review standards and etiquette
 - [Commit Messages](https://github.com/techkraft/best-practices/blob/main/git/06-commits.md) — Clear, actionable versioning
 
 ## Core Values
 
-- **Continuous Learning** — Deliberate tool choices, evidence of knowing *why* not just *how*
-- **Responsibility** — Owns the full output; nothing silently dropped; limitations acknowledged
-- **Attention to Detail** — README verified against actual system; work checked, not blindly accepted
+- **Continuous Learning** — Deliberate tool choices; evidence of knowing *why*, not just *how*
+- **Responsibility** — Own the full output; nothing silently dropped; acknowledge limitations
+- **Attention to Detail** — Verify README against actual system; check work, don't accept blindly
+- **Integrity** — Honest, transparent, and accountable in everything we do
 
 ---
 
-We engineer systems that matter. Interested in working together? [Get in touch](mailto:kapil@techkraftinc.com).
+Interested in building with us? [Get in touch](mailto:kapil@techkraftinc.com) or [view open positions](https://techkraftinc.com/careers/).
